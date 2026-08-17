@@ -118,7 +118,7 @@ ul li a {
     top: 0;
     right: 0;
     transform: translateY(-100%);
-    width: 40%;
+    width: 50%;
     padding: 20px 14px;
     border-radius: 17px;
     transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
